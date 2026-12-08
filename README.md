@@ -13,3 +13,12 @@ Monorepo for an autonomous RC car project.
 | `ml/`       | Machine learning models |
 | `infra/`    | Infrastructure and deployment |
 | `docs/`     | Documentation |
+
+## Getting started
+
+```bash
+docker compose up --build
+```
+
+- Frontend: http://localhost:5173
+- Backend API: http://localhost:8000 (docs at http://localhost:8000/docs)
