@@ -1,11 +1,15 @@
 import { useEffect, useState } from "react";
 
+interface HealthResponse {
+  status: string;
+}
+
 export default function App() {
-  const [status, setStatus] = useState("loading...");
+  const [status, setStatus] = useState<string>("loading...");
 
   useEffect(() => {
     fetch("/api/health")
-      .then((res) => res.json())
+      .then((res) => res.json() as Promise<HealthResponse>)
       .then((data) => setStatus(data.status))
       .catch(() => setStatus("unreachable"));
   }, []);
