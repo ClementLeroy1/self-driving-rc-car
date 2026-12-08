@@ -16,3 +16,4 @@ data/
 *.ckpt
 *.pt
 .pio/
+*.tsbuildinfo
